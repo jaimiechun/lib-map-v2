@@ -25,6 +25,7 @@ COUNTRY_ALIASES = {
     "democratic republic of the congo (drc)": "DR Congo",
     "india:": "India",
     "lao pdr": "Laos",
+    "palestine (gaza strip)": "Palestine",
     "palestinian territories": "Palestine",
     "papau new guinea": "Papua New Guinea",
     "russian federation": "Russia",

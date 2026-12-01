@@ -71,6 +71,19 @@
       },
       {
         "level": "site",
+        "location": "Cordoba & Buenos Aires",
+        "lat": -34.5986,
+        "lng": -58.4039,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://www.preprints.org/frontend/manuscript/92c64217115e20d48040c2589ad602ec/download_pub",
+        "contact": null
+      },
+      {
+        "level": "site",
         "location": "Buenos Aires",
         "lat": -34.7,
         "lng": -58.5167,
@@ -84,16 +97,16 @@
       },
       {
         "level": "site",
-        "location": "Cordoba & Buenos Aires",
-        "lat": -34.5986,
-        "lng": -58.4039,
+        "location": "National sample of urban centres with more than 80,000 inhabitants, in four regions: Ciudad Autónoma de Buenos Aires (CABA), Buenos Aires Metropolitan Area, other metropolitan areas, other urban areas of the interior (no specific cities named)",
+        "lat": -38.4161,
+        "lng": -63.6167,
         "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": null,
-        "link": "https://www.preprints.org/frontend/manuscript/92c64217115e20d48040c2589ad602ec/download_pub",
-        "contact": null
+        "dates": "Second half of 2023 (winter)",
+        "link": "https://doi.org/10.3390/su18083707",
+        "contact": "observatorio_deudasocial@uca.edu.ar"
       },
       {
         "level": "national",
@@ -177,7 +190,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2026",
-        "link": "https://www.helvetas.org/en/switzerland",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
         "contact": "john.brogan@helvetas.org"
       },
       {
@@ -213,7 +226,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": null,
-        "link": "https://www.helvetas.org/en/switzerland",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
         "contact": "john.brogan@helvetas.org"
       },
       {
@@ -252,8 +265,21 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "mailto:scott.miller@charitywater.org",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
+      },
+      {
+        "level": "site",
+        "location": "Oubritenga Province, Plateau Central (villages near Ziniaré and Loumbila)",
+        "lat": 12.5833,
+        "lng": -1.2979,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "May–July 2021 (survey June–July 2021); 10 follow-up interviews January 2022",
+        "link": "https://doi.org/10.1175/WCAS-D-22-0105.1",
+        "contact": null
       },
       {
         "level": "national",
@@ -278,6 +304,58 @@
     "status": "mixed",
     "nationallyRepresentative": true,
     "entries": [
+      {
+        "level": "site",
+        "location": "Kulna- Kulna",
+        "lat": 22.35,
+        "lng": 89.3,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
+        "contact": "john.brogan@helvetas.org"
+      },
+      {
+        "level": "site",
+        "location": "Kulna- Bagerhat",
+        "lat": 22.666667,
+        "lng": 89.8,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
+        "contact": "john.brogan@helvetas.org"
+      },
+      {
+        "level": "site",
+        "location": "Chittagong-Cox's Bazaar",
+        "lat": 21.4289,
+        "lng": 92.015,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
+        "contact": "john.brogan@helvetas.org"
+      },
+      {
+        "level": "site",
+        "location": "Khulna District",
+        "lat": 22.8456,
+        "lng": 89.5403,
+        "tool": "HWISE-12",
+        "status": "Ongoing",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Feb 2023-ongoing",
+        "link": "https://bmjopen.bmj.com/content/14/4/e079451",
+        "contact": null
+      },
       {
         "level": "site",
         "location": "Chakaria",
@@ -345,6 +423,19 @@
       },
       {
         "level": "site",
+        "location": "Dhaka",
+        "lat": 23.777176,
+        "lng": 90.399452,
+        "tool": "HWISE-12",
+        "status": "Planned",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://www.impact-initiatives.org/what-we-do/reach/",
+        "contact": "geneva@impact-initiatives.org"
+      },
+      {
+        "level": "site",
         "location": "bandarban",
         "lat": 22.1961,
         "lng": 92.2176,
@@ -366,7 +457,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2024",
-        "link": "https://www.sciencedirect.com/science/article/pii/S2590061725000973",
+        "link": "https://www.sciencedirect.com/science/article/pii/S2590061725000973#bb0200",
         "contact": null
       },
       {
@@ -379,73 +470,8 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": null,
-        "link": "https://www.sciencedirect.com/science/article/pii/S2590061725000973",
+        "link": "https://www.sciencedirect.com/science/article/pii/S2590061725000973#bb0200",
         "contact": null
-      },
-      {
-        "level": "site",
-        "location": "Kulna- Kulna",
-        "lat": 22.35,
-        "lng": 89.3,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2024",
-        "link": "https://www.helvetas.org/en/switzerland",
-        "contact": "john.brogan@helvetas.org"
-      },
-      {
-        "level": "site",
-        "location": "Kulna- Bagerhat",
-        "lat": 22.666667,
-        "lng": 89.8,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2024",
-        "link": "https://www.helvetas.org/en/switzerland",
-        "contact": "john.brogan@helvetas.org"
-      },
-      {
-        "level": "site",
-        "location": "Chittagong-Cox's Bazaar",
-        "lat": 21.4289,
-        "lng": 92.015,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2024",
-        "link": "https://www.helvetas.org/en/switzerland",
-        "contact": "john.brogan@helvetas.org"
-      },
-      {
-        "level": "site",
-        "location": "Khulna District",
-        "lat": 22.8456,
-        "lng": 89.5403,
-        "tool": "HWISE-12",
-        "status": "Ongoing",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "Feb 2023-ongoing",
-        "link": "https://bmjopen.bmj.com/content/14/4/e079451",
-        "contact": null
-      },
-      {
-        "level": "site",
-        "location": "Dhaka",
-        "lat": 23.777176,
-        "lng": 90.399452,
-        "tool": "HWISE-12",
-        "status": "Planned",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://www.impact-initiatives.org/what-we-do/reach/",
-        "contact": "geneva@impact-initiatives.org"
       },
       {
         "level": "site",
@@ -457,7 +483,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -534,16 +560,16 @@
     "entries": [
       {
         "level": "site",
-        "location": "Ceará",
-        "lat": -5.4984,
-        "lng": -39.3206,
+        "location": "Belem, Para",
+        "lat": -1.4563,
+        "lng": -48.5013,
         "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": null,
-        "link": "https://gh.bmj.com/content/4/5/e001750",
-        "contact": null
+        "dates": "2021-2024",
+        "link": null,
+        "contact": "mialto:rhue.3@osu.edu"
       },
       {
         "level": "site",
@@ -573,16 +599,16 @@
       },
       {
         "level": "site",
-        "location": "Belem, Para",
-        "lat": -1.4563,
-        "lng": -48.5013,
+        "location": "Ceará",
+        "lat": -5.4984,
+        "lng": -39.3206,
         "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "2021-2024",
-        "link": "http://l.facebook.com/l.php?u=https%3A%2F%2Fiwaponline.com%2Fwashdev%2Farticle%2F15%2F7%2F594%2F108723%2FCoping-with-water-insecurity-despite-access-and%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBExUnVFVU90bE90bGtqTjhJZHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR69SwGIKtBBTE0TR5RvZNnVrHbT6YnvNQI7t-2mQOgr-Fl-48RdBM2TPNcBfA_aem_YjjYyub_mbgbfaGA0hrH_A&h=AT2nj1ALytA9VGpeqNfGg-M1PHme7wyGpV7RKxwQikiAY1Kz8SgVZp2DDitwde6yz4n0z_QvaDeBBlaJkHiESVcZX9jQcwCWYwycKH6oCeXjv8m0SqKYpLqgMWmCuiMZzBuFWGA2y8IMfcmvig&__tn__=-UK*F",
-        "contact": "mialto:rhue.3@osu.edu"
+        "dates": null,
+        "link": "https://gh.bmj.com/content/4/5/e001750",
+        "contact": null
       },
       {
         "level": "site",
@@ -648,6 +674,58 @@
         "dates": "2024-2025",
         "link": null,
         "contact": "rosana@nutricao.ufrj.br"
+      },
+      {
+        "level": "site",
+        "location": "Belém, Pará (households across the city, mostly in low-lying “baixada” areas; neighborhoods not named)",
+        "lat": -1.4558,
+        "lng": -48.5044,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.2166/washdev.2025.063",
+        "contact": "rhue.3@osu.edu"
+      },
+      {
+        "level": "site",
+        "location": "Urban area of Itapiranga, Amazonas (three health areas of the town)",
+        "lat": -2.7469,
+        "lng": -58.02,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "August–November 2021",
+        "link": "https://doi.org/10.1590/0102-311xpt125423",
+        "contact": "angelica.medeiros@unifesp.br"
+      },
+      {
+        "level": "site",
+        "location": "Nenelândia, Quixeramobim, Ceará",
+        "lat": -5.44617,
+        "lng": -39.19696,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Jan–May 2024",
+        "link": "https://www.cahiersagricultures.fr/articles/cagri/full_html/2026/01/cagri250109/cagri250109.html",
+        "contact": "leticiageoufc@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "Belém, Quixeramobim, Ceará",
+        "lat": -5.2905,
+        "lng": -39.14942,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Jan–May 2024",
+        "link": "https://www.cahiersagricultures.fr/articles/cagri/full_html/2026/01/cagri250109/cagri250109.html",
+        "contact": "leticiageoufc@gmail.com"
       },
       {
         "level": "national",
@@ -731,7 +809,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       }
     ]
@@ -755,6 +833,19 @@
         "source": null,
         "dates": "February 2019 to January 2020",
         "link": "https://www.sciencedirect.com/science/article/pii/S0277953622001708",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Six Nations of the Grand River First Nation, Ontario",
+        "lat": 43.06,
+        "lng": -80.1,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2019–2020",
+        "link": "https://doi.org/10.1016/j.socscimed.2022.114864",
         "contact": null
       },
       {
@@ -849,7 +940,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -900,32 +991,6 @@
     "entries": [
       {
         "level": "site",
-        "location": "Lubumbashi",
-        "lat": -11.67,
-        "lng": 27.48,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": null,
-        "contact": "ericisoloyav@gmail.com"
-      },
-      {
-        "level": "site",
-        "location": "Kahemba",
-        "lat": -7.333332,
-        "lng": 19.0166666,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://gh.bmj.com/content/4/5/e001750",
-        "contact": null
-      },
-      {
-        "level": "site",
         "location": "Uvira",
         "lat": -3.5149,
         "lng": 29.14,
@@ -934,7 +999,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2021",
-        "link": "https://osf.io/tdspg/?view_only=f85189ea00fd42b1b58ab81ec409c8ae",
+        "link": "https://osf.io/tdspg/files/osfstorage?view_only=f85189ea00fd42b1b58ab81ec409c8ae",
         "contact": "Karin.Gallandat@eawag.ch"
       },
       {
@@ -952,6 +1017,19 @@
       },
       {
         "level": "site",
+        "location": "Kahemba",
+        "lat": -7.333332,
+        "lng": 19.0166666,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://gh.bmj.com/content/4/5/e001750",
+        "contact": null
+      },
+      {
+        "level": "site",
         "location": "120 Health Zones in the East",
         "lat": -3.37,
         "lng": 29.14,
@@ -962,6 +1040,32 @@
         "dates": "2025",
         "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=democratic-republic-of-the-congo&dates=Date&ptype=dataset&initiative=reach",
         "contact": "geneva@impact-initiatives.org"
+      },
+      {
+        "level": "site",
+        "location": "Lubumbashi",
+        "lat": -11.67,
+        "lng": 27.48,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": null,
+        "contact": "ericisoloyav@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "Uvira, South Kivu (city-wide, representative of about 90% of the population)",
+        "lat": -3.3955,
+        "lng": 29.1378,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "September 2021",
+        "link": "https://doi.org/10.1371/journal.pntd.0011934",
+        "contact": "vidzopatrick@gmail.com"
       },
       {
         "level": "national",
@@ -1011,6 +1115,19 @@
     "entries": [
       {
         "level": "site",
+        "location": "Villa Hermosa, Cartagena",
+        "lat": 10.391,
+        "lng": -75.4794,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000154",
+        "contact": null
+      },
+      {
+        "level": "site",
         "location": "Honda",
         "lat": 5.205118,
         "lng": -74.737081,
@@ -1024,15 +1141,15 @@
       },
       {
         "level": "site",
-        "location": "Villa Hermosa, Cartagena",
-        "lat": 10.391,
-        "lng": -75.4794,
+        "location": "Cartagena",
+        "lat": 10.3932,
+        "lng": -75.4832,
         "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
         "dates": null,
-        "link": "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000154",
+        "link": "https://gh.bmj.com/content/4/5/e001750",
         "contact": null
       },
       {
@@ -1060,19 +1177,6 @@
         "dates": null,
         "link": null,
         "contact": "oespinal@unal.edu.co"
-      },
-      {
-        "level": "site",
-        "location": "Cartagena",
-        "lat": 10.3932,
-        "lng": -75.4832,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://gh.bmj.com/content/4/5/e001750",
-        "contact": null
       },
       {
         "level": "national",
@@ -1155,6 +1259,19 @@
         "dates": "July 2025",
         "link": null,
         "contact": "KeeganKrause2025@u.northwestern.edu"
+      },
+      {
+        "level": "site",
+        "location": "Malpaez; La Canela; Los Caguiles (San Cristóbal)",
+        "lat": 18.4167,
+        "lng": -70.1,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.3828/idpr.2024.21",
+        "contact": null
       },
       {
         "level": "national",
@@ -1315,19 +1432,6 @@
       },
       {
         "level": "site",
-        "location": "Hosanna town",
-        "lat": 7.55,
-        "lng": 37.85,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "April 21, 2022 to May 27, 2022",
-        "link": "https://doi.org/10.2166/wh.2024.026",
-        "contact": null
-      },
-      {
-        "level": "site",
         "location": "Bahir Dar",
         "lat": 11.574209,
         "lng": 37.361353,
@@ -1351,6 +1455,32 @@
         "dates": "2017-2019",
         "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10021625/",
         "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Hosanna town",
+        "lat": 7.55,
+        "lng": 37.85,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "April 21, 2022 to May 27, 2022",
+        "link": "https://doi.org/10.2166/wh.2024.026",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Humanitarian sites in country, unknown",
+        "lat": 9.016667,
+        "lng": 38.75,
+        "tool": "HWISE-4",
+        "status": "Planned",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2025",
+        "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=ethiopia&dates=Date&ptype=dataset&initiative=reach",
+        "contact": "geneva@impact-initiatives.org"
       },
       {
         "level": "site",
@@ -1406,19 +1536,6 @@
       },
       {
         "level": "site",
-        "location": "Humanitarian sites in country, unknown",
-        "lat": 9.016667,
-        "lng": 38.75,
-        "tool": "HWISE-4",
-        "status": "Planned",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2025",
-        "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=ethiopia&dates=Date&ptype=dataset&initiative=reach",
-        "contact": "geneva@impact-initiatives.org"
-      },
-      {
-        "level": "site",
         "location": "Sidama region, southern Ethiopia",
         "lat": 6.5831,
         "lng": 38.569,
@@ -1440,8 +1557,112 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
+      },
+      {
+        "level": "site",
+        "location": "Shalla, West Arsi Zone, Oromia",
+        "lat": 7.45,
+        "lng": 38.6,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "March–May 2021 (baseline); 2022 (follow-up)",
+        "link": "https://doi.org/10.1371/journal.pntd.0012399",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Siraro, West Arsi Zone, Oromia",
+        "lat": 7.35,
+        "lng": 38.45,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "March–May 2021 (baseline); 2022 (follow-up)",
+        "link": "https://doi.org/10.1371/journal.pntd.0012399",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Shashemane Rural, West Arsi Zone, Oromia",
+        "lat": 7.2,
+        "lng": 38.6,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "March–May 2021 (baseline); 2022 (follow-up)",
+        "link": "https://doi.org/10.1371/journal.pntd.0012399",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Eastern Hararghe, Oromia; Haramaya district; Kersa district; Harar",
+        "lat": null,
+        "lng": null,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1016/j.ssmmh.2021.100008",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Haramaya University HDSS, rural Eastern Ethiopia (12 kebeles)",
+        "lat": null,
+        "lng": null,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1016/j.jand.2026.156303",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Wenago District",
+        "lat": 6.29,
+        "lng": 38.29,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "1 Jan–30 Apr 2024",
+        "link": "https://doi.org/10.1155/bmri/7129618",
+        "contact": "yeroosaa@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "Amhara Region; 50 kebeles in three woredas",
+        "lat": 11.6,
+        "lng": 37.4,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2017–2019 (HWISE wave needs confirmation)",
+        "link": "https://doi.org/10.1371/journal.pgph.0000056",
+        "contact": "matthew.freeman@emory.edu"
+      },
+      {
+        "level": "site",
+        "location": "Hosanna (Hosaena) town, peri-urban and informal settlements",
+        "lat": 7.55,
+        "lng": 37.85,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "21 Apr–27 May 2022",
+        "link": "https://doi.org/10.2166/wh.2024.026",
+        "contact": "abioabera@gmail.com"
       },
       {
         "level": "national",
@@ -1576,68 +1797,16 @@
     "entries": [
       {
         "level": "site",
-        "location": "Northern Region: The Tolon District and Kumbungu District",
-        "lat": 9.4167,
-        "lng": -1.0333,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://cdn.nutrition.org/article/S2475-2991(24)00931-4/fulltext",
-        "contact": null
-      },
-      {
-        "level": "site",
-        "location": "Accra",
-        "lat": 5.614818,
-        "lng": -0.205874,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "June 2017",
-        "link": "https://gh.bmj.com/content/4/5/e001750",
-        "contact": null
-      },
-      {
-        "level": "site",
-        "location": "Upper West Region",
-        "lat": 10.456167,
-        "lng": -2.293139,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "November 10, 2022 – January 31, 2023",
-        "link": "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000216",
-        "contact": null
-      },
-      {
-        "level": "site",
-        "location": "Accra",
-        "lat": 5.6037,
-        "lng": -0.187,
+        "location": "Various northern Ghana districts",
+        "lat": 9.5,
+        "lng": -1.0,
         "tool": "IWISE-4",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": null,
-        "link": "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000519",
-        "contact": "frederickgbgoddard@gmail.com"
-      },
-      {
-        "level": "site",
-        "location": "Upper East and Northern Regions",
-        "lat": 10.5167,
-        "lng": -0.8667,
-        "tool": "HWISE-4",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "July 2020 – July 2021)",
-        "link": "https://link.springer.com/content/pdf/10.1007/s12571-023-01412-1.pdf",
-        "contact": null
+        "dates": "May/June 2023",
+        "link": null,
+        "contact": "kara.stuart@aquaya.org"
       },
       {
         "level": "site",
@@ -1667,6 +1836,19 @@
       },
       {
         "level": "site",
+        "location": "Accra",
+        "lat": 5.6037,
+        "lng": -0.187,
+        "tool": "IWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000519",
+        "contact": "frederickgbgoddard@gmail.com"
+      },
+      {
+        "level": "site",
         "location": "Accra & Tamale",
         "lat": 5.6037,
         "lng": -0.187,
@@ -1676,6 +1858,58 @@
         "source": null,
         "dates": "March 2020",
         "link": "https://www.sciencedirect.com/science/article/abs/pii/S0277953622002763",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Upper West Region",
+        "lat": 10.456167,
+        "lng": -2.293139,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "November 10, 2022 – January 31, 2023",
+        "link": "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000216",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Northern Region: The Tolon District and Kumbungu District",
+        "lat": 9.4167,
+        "lng": -1.0333,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://cdn.nutrition.org/article/S2475-2991(24)00931-4/fulltext",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Accra",
+        "lat": 5.614818,
+        "lng": -0.205874,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "June 2017",
+        "link": "https://gh.bmj.com/content/4/5/e001750",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Upper East and Northern Regions",
+        "lat": 10.5167,
+        "lng": -0.8667,
+        "tool": "HWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "July 2020 – July 2021)",
+        "link": "https://link.springer.com/content/pdf/10.1007/s12571-023-01412-1.pdf",
         "contact": null
       },
       {
@@ -1715,7 +1949,7 @@
         "source": null,
         "dates": "July/August 2022",
         "link": null,
-        "contact": "haleemah.qureshi@aquaya.org"
+        "contact": "caroline.delaire@aquaya.org"
       },
       {
         "level": "site",
@@ -1728,7 +1962,7 @@
         "source": null,
         "dates": "July/August 2022",
         "link": null,
-        "contact": "haleemah.qureshi@aquaya.org"
+        "contact": "caroline.delaire@aquaya.org"
       },
       {
         "level": "site",
@@ -1745,16 +1979,159 @@
       },
       {
         "level": "site",
-        "location": "Various northern Ghana districts",
-        "lat": 9.5,
-        "lng": -1.0,
-        "tool": "IWISE-4",
+        "location": "Chorkor, Accra",
+        "lat": 5.528,
+        "lng": -0.244,
+        "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "May/June 2023",
-        "link": null,
-        "contact": "kara.stuart@aquaya.org"
+        "dates": "September–December 12, 2021",
+        "link": "https://doi.org/10.1371/journal.pwat.0000427",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Korle Gono, Accra",
+        "lat": 5.53,
+        "lng": -0.227,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "September–December 12, 2021",
+        "link": "https://doi.org/10.1371/journal.pwat.0000427",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Jamestown, Accra",
+        "lat": 5.535,
+        "lng": -0.211,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "September–December 12, 2021",
+        "link": "https://doi.org/10.1371/journal.pwat.0000427",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Greater Accra Region; 11 unnamed hospitals and health centers",
+        "lat": 5.6037,
+        "lng": -0.187,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "March–May 2022",
+        "link": "https://doi.org/10.1371/journal.pgph.0002747",
+        "contact": "jerry.nutor@ucsf.edu"
+      },
+      {
+        "level": "site",
+        "location": "Teiman",
+        "lat": 5.73,
+        "lng": -0.15,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Mar–Apr 2025",
+        "link": "https://doi.org/10.3390/ijerph23060799",
+        "contact": "gaoobeng-amoako@ug.edu.gh"
+      },
+      {
+        "level": "site",
+        "location": "Kweiman",
+        "lat": 5.7,
+        "lng": -0.15,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Mar–Apr 2025",
+        "link": "https://doi.org/10.3390/ijerph23060799",
+        "contact": "gaoobeng-amoako@ug.edu.gh"
+      },
+      {
+        "level": "site",
+        "location": "Oyarifa",
+        "lat": 5.72,
+        "lng": -0.13,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Mar–Apr 2025",
+        "link": "https://doi.org/10.3390/ijerph23060799",
+        "contact": "gaoobeng-amoako@ug.edu.gh"
+      },
+      {
+        "level": "site",
+        "location": "Danfa",
+        "lat": 5.78,
+        "lng": -0.1,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Mar–Apr 2025",
+        "link": "https://doi.org/10.3390/ijerph23060799",
+        "contact": "gaoobeng-amoako@ug.edu.gh"
+      },
+      {
+        "level": "site",
+        "location": "Wa West District",
+        "lat": 10.05,
+        "lng": -2.85,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "May–Jun 2024",
+        "link": "https://doi.org/10.1016/j.socscimed.2026.119222",
+        "contact": "20uwa@queensu.ca"
+      },
+      {
+        "level": "site",
+        "location": "Daffiama-Bussie-Issa District",
+        "lat": 10.38,
+        "lng": -2.61,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "May–Jun 2024",
+        "link": "https://doi.org/10.1016/j.socscimed.2026.119222",
+        "contact": "20uwa@queensu.ca"
+      },
+      {
+        "level": "site",
+        "location": "Nadowli-Kaleo District",
+        "lat": 10.36,
+        "lng": -2.58,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "May–Jun 2024",
+        "link": "https://doi.org/10.1016/j.socscimed.2026.119222",
+        "contact": "20uwa@queensu.ca"
+      },
+      {
+        "level": "site",
+        "location": "Specific sites not reported; Ghana country-level point",
+        "lat": 7.9465,
+        "lng": -1.0232,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "September 2021–January 2022",
+        "link": "https://doi.org/10.1093/heapro/daag111",
+        "contact": "sk8dhill@uwaterloo.ca"
       },
       {
         "level": "site",
@@ -1890,8 +2267,8 @@
       {
         "level": "site",
         "location": "Huehuetenango",
-        "lat": 15.308832098,
-        "lng": -91.472331444,
+        "lat": 15.3088321,
+        "lng": -91.47233144,
         "tool": "HWISE-12",
         "status": "Planned",
         "nationallyRepresentative": false,
@@ -1961,6 +2338,19 @@
       },
       {
         "level": "site",
+        "location": "Humanitarian sites in country, unknown",
+        "lat": 18.594167,
+        "lng": -72.307222,
+        "tool": "HWISE-4",
+        "status": "Planned",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2025",
+        "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=haiti&dates=Date&ptype=dataset&initiative=reach",
+        "contact": "geneva@impact-initiatives.org"
+      },
+      {
+        "level": "site",
         "location": "National",
         "lat": 19.7,
         "lng": -71.8,
@@ -1984,19 +2374,6 @@
         "dates": "Sep-23",
         "link": null,
         "contact": "scollin4@tulane.edu"
-      },
-      {
-        "level": "site",
-        "location": "Humanitarian sites in country, unknown",
-        "lat": 18.594167,
-        "lng": -72.307222,
-        "tool": "HWISE-4",
-        "status": "Planned",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2025",
-        "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=haiti&dates=Date&ptype=dataset&initiative=reach",
-        "contact": "geneva@impact-initiatives.org"
       },
       {
         "level": "national",
@@ -2061,6 +2438,19 @@
         "contact": null
       },
       {
+        "level": "site",
+        "location": "Sumba Island, East Nusa Tenggara",
+        "lat": -9.65,
+        "lng": 119.9,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1016/j.socscimed.2023.116507",
+        "contact": null
+      },
+      {
         "level": "national",
         "location": null,
         "lat": null,
@@ -2083,32 +2473,6 @@
     "status": "mixed",
     "nationallyRepresentative": true,
     "entries": [
-      {
-        "level": "site",
-        "location": "Rajasthan",
-        "lat": 27.391277,
-        "lng": 73.432617,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "March 2018",
-        "link": "https://gh.bmj.com/content/4/5/e001750",
-        "contact": "wise_scales@northwestern.edu"
-      },
-      {
-        "level": "site",
-        "location": "Pune",
-        "lat": 18.51957,
-        "lng": 73.85535,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://gh.bmj.com/content/4/5/e001750",
-        "contact": null
-      },
       {
         "level": "site",
         "location": "Nagapattinam district",
@@ -2150,6 +2514,32 @@
       },
       {
         "level": "site",
+        "location": "Rajasthan",
+        "lat": 27.391277,
+        "lng": 73.432617,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "March 2018",
+        "link": "https://gh.bmj.com/content/4/5/e001750",
+        "contact": "wise_scales@northwestern.edu"
+      },
+      {
+        "level": "site",
+        "location": "Pune",
+        "lat": 18.51957,
+        "lng": 73.85535,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://gh.bmj.com/content/4/5/e001750",
+        "contact": null
+      },
+      {
+        "level": "site",
         "location": "various charity: water sites",
         "lat": 20.5937,
         "lng": 78.9623,
@@ -2158,8 +2548,34 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
+      },
+      {
+        "level": "site",
+        "location": "Vellore City, Tamil Nadu (three unnamed slum localities)",
+        "lat": 12.9165,
+        "lng": 79.1325,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "September–December 2023",
+        "link": "https://doi.org/10.1002/hsr2.70811",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Mumbai, India",
+        "lat": 19.076,
+        "lng": 72.8777,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "August 2021–February 2022",
+        "link": "https://doi.org/10.1017/gmh.2024.27",
+        "contact": "carmen.logie@utoronto.ca"
       },
       {
         "level": "national",
@@ -2209,6 +2625,19 @@
         "dates": "Ongoing",
         "link": null,
         "contact": "ayousefi@iut.ac.ir"
+      },
+      {
+        "level": "site",
+        "location": "Sistan and Baluchestan Province",
+        "lat": null,
+        "lng": null,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1016/j.ssmmh.2025.100563",
+        "contact": null
       }
     ]
   },
@@ -2314,19 +2743,6 @@
     "entries": [
       {
         "level": "site",
-        "location": "Kisumu",
-        "lat": -0.083333,
-        "lng": 34.766667,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://gh.bmj.com/content/4/5/e001750",
-        "contact": null
-      },
-      {
-        "level": "site",
         "location": "Nairobi",
         "lat": -1.3036,
         "lng": 36.8679,
@@ -2336,6 +2752,19 @@
         "source": null,
         "dates": "April to June 2020",
         "link": "https://pubmed.ncbi.nlm.nih.gov/35930847/",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Six sublocations in Barut Ward within Nakuru County: Kelelwet, Kipsimbol, Kigonor, Parkview, Lalwet, Mwariki",
+        "lat": -0.3011,
+        "lng": 36.08,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Nov 2021-March 2022",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/36777475/",
         "contact": null
       },
       {
@@ -2366,16 +2795,42 @@
       },
       {
         "level": "site",
-        "location": "Six sublocations in Barut Ward within Nakuru County: Kelelwet, Kipsimbol, Kigonor, Parkview, Lalwet, Mwariki",
-        "lat": -0.3011,
-        "lng": 36.08,
+        "location": "Kisumu",
+        "lat": -0.083333,
+        "lng": 34.766667,
         "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "Nov 2021-March 2022",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/36777475/",
+        "dates": null,
+        "link": "https://gh.bmj.com/content/4/5/e001750",
         "contact": null
+      },
+      {
+        "level": "site",
+        "location": "2 camps in 4 counties in the north",
+        "lat": -1.28333,
+        "lng": 36.81667,
+        "tool": "HWISE-4",
+        "status": "Planned",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2025",
+        "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=kenya&dates=Date&ptype=dataset&initiative=reach",
+        "contact": "geneva@impact-initiatives.org"
+      },
+      {
+        "level": "site",
+        "location": "Humanitarian sites in country, unknown",
+        "lat": -1.266667,
+        "lng": 36.8,
+        "tool": "HWISE-4",
+        "status": "Planned",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2025",
+        "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=kenya&dates=Date&ptype=dataset&initiative=reach",
+        "contact": "geneva@impact-initiatives.org"
       },
       {
         "level": "site",
@@ -2418,6 +2873,19 @@
       },
       {
         "level": "site",
+        "location": "various charity: water sites",
+        "lat": -0.0236,
+        "lng": 37.9062,
+        "tool": "HWISE-12",
+        "status": "Planned",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Expected Mid/Late 2025",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
+        "contact": "scott.miller@charitywater.org"
+      },
+      {
+        "level": "site",
         "location": "Makueni County",
         "lat": -1.804,
         "lng": 37.7859,
@@ -2431,42 +2899,237 @@
       },
       {
         "level": "site",
-        "location": "2 camps in 4 counties in the north",
-        "lat": -1.28333,
-        "lng": 36.81667,
-        "tool": "HWISE-4",
-        "status": "Planned",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2025",
-        "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=kenya&dates=Date&ptype=dataset&initiative=reach",
-        "contact": "geneva@impact-initiatives.org"
-      },
-      {
-        "level": "site",
-        "location": "Humanitarian sites in country, unknown",
-        "lat": -1.266667,
-        "lng": 36.8,
-        "tool": "HWISE-4",
-        "status": "Planned",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2025",
-        "link": "https://www.impact-initiatives.org/where-we-work/democratic-republic-of-the-congo/?pcountry=kenya&dates=Date&ptype=dataset&initiative=reach",
-        "contact": "geneva@impact-initiatives.org"
-      },
-      {
-        "level": "site",
-        "location": "various charity: water sites",
-        "lat": -0.0236,
-        "lng": 37.9062,
+        "location": "Rota Beach area",
+        "lat": -0.12,
+        "lng": 34.72,
         "tool": "HWISE-12",
-        "status": "Planned",
+        "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
-        "contact": "scott.miller@charitywater.org"
+        "dates": "Jun and Nov 2024",
+        "link": "https://doi.org/10.1093/inthealth/ihag064",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Ogal Beach area",
+        "lat": -0.1,
+        "lng": 34.73,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Jun and Nov 2024",
+        "link": "https://doi.org/10.1093/inthealth/ihag064",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Majengo Nairobi",
+        "lat": -1.29,
+        "lng": 36.85,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Jun and Nov 2024",
+        "link": "https://doi.org/10.1093/inthealth/ihag064",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Mathare Nairobi",
+        "lat": -1.26,
+        "lng": 36.86,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Jun and Nov 2024",
+        "link": "https://doi.org/10.1093/inthealth/ihag064",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Daasanach communities near Ileret, Lake Turkana",
+        "lat": 4.31,
+        "lng": 36.23,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2022 drought; exact months verify",
+        "link": "https://doi.org/10.1002/ajhb.70009",
+        "contact": "arosinger@psu.edu"
+      },
+      {
+        "level": "site",
+        "location": "Viwandani",
+        "lat": -1.309,
+        "lng": 36.873,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "July 2020 survey; recall April–June 2020",
+        "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/9258418",
+        "contact": "nupurjoshi@arizona.edu"
+      },
+      {
+        "level": "site",
+        "location": "Mukuru Kwa Reuben",
+        "lat": -1.316,
+        "lng": 36.877,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "July 2020 survey; recall April–June 2020",
+        "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/9258418",
+        "contact": "nupurjoshi@arizona.edu"
+      },
+      {
+        "level": "site",
+        "location": "Mukuru Kwa Njenga",
+        "lat": -1.32,
+        "lng": 36.89,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "July 2020 survey; recall April–June 2020",
+        "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/9258418",
+        "contact": "nupurjoshi@arizona.edu"
+      },
+      {
+        "level": "site",
+        "location": "Kisumu West Sub-county",
+        "lat": -0.08,
+        "lng": 34.67,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Aug–Sep 2023",
+        "link": "https://doi.org/10.1007/s10461-026-05152-z",
+        "contact": "sgyan@ug.edu.gh"
+      },
+      {
+        "level": "site",
+        "location": "Seme Sub-county",
+        "lat": -0.13,
+        "lng": 34.52,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Aug–Sep 2023",
+        "link": "https://doi.org/10.1007/s10461-026-05152-z",
+        "contact": "sgyan@ug.edu.gh"
+      },
+      {
+        "level": "site",
+        "location": "Nyakach Sub-county",
+        "lat": -0.28,
+        "lng": 34.96,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Aug 2024–Feb 2025",
+        "link": "https://doi.org/10.2166/wh.2026.273",
+        "contact": "Jacquelyne.Odak@ucsf.edu"
+      },
+      {
+        "level": "site",
+        "location": "Nyando Sub-county",
+        "lat": -0.17,
+        "lng": 35.01,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Aug 2024–Feb 2025",
+        "link": "https://doi.org/10.2166/wh.2026.273",
+        "contact": "Jacquelyne.Odak@ucsf.edu"
+      },
+      {
+        "level": "site",
+        "location": "Seme Sub-county",
+        "lat": -0.13,
+        "lng": 34.52,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "Aug–Sep 2023",
+        "link": "https://doi.org/10.2166/wh.2026.273",
+        "contact": "sgyan@ug.edu.gh"
+      },
+      {
+        "level": "site",
+        "location": "Nakuru County; individual survey sublocations not established",
+        "lat": -0.3,
+        "lng": 36.08,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "16–23 Nov 2021 and 5–14 Mar 2022",
+        "link": "https://doi.org/10.1038/s41545-023-00221-5",
+        "contact": "wise_scales@northwestern.edu"
+      },
+      {
+        "level": "site",
+        "location": "Mukuru Kwa Reuben, Nairobi",
+        "lat": -1.313,
+        "lng": 36.867,
+        "tool": "IWISE-12; HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2019 (preliminary qualitative research); July 2020 (household HWISE surveys, with additional homeowner sampling)",
+        "link": "https://cgspace.cgiar.org/server/api/core/bitstreams/77ad8282-b08a-435e-8e78-5c997e31a9af/content",
+        "contact": "nupurjoshi@arizona.edu"
+      },
+      {
+        "level": "site",
+        "location": "Mukuru Kwa Njenga, Nairobi",
+        "lat": -1.317,
+        "lng": 36.885,
+        "tool": "IWISE-12; HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2019 (preliminary qualitative research); July 2020 (household HWISE surveys, with additional homeowner sampling)",
+        "link": "https://cgspace.cgiar.org/server/api/core/bitstreams/77ad8282-b08a-435e-8e78-5c997e31a9af/content",
+        "contact": "nupurjoshi@arizona.edu"
+      },
+      {
+        "level": "site",
+        "location": "Viwandani, Nairobi",
+        "lat": -1.31,
+        "lng": 36.855,
+        "tool": "IWISE-12; HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2019 (preliminary qualitative research); July 2020 (household HWISE surveys, with additional homeowner sampling)",
+        "link": "https://cgspace.cgiar.org/server/api/core/bitstreams/77ad8282-b08a-435e-8e78-5c997e31a9af/content",
+        "contact": "nupurjoshi@arizona.edu"
+      },
+      {
+        "level": "site",
+        "location": "Specific sites not reported; Kenya country-level point",
+        "lat": 0.0236,
+        "lng": 37.9062,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "September 2021–January 2022",
+        "link": "https://doi.org/10.1093/heapro/daag111",
+        "contact": "sk8dhill@uwaterloo.ca"
       },
       {
         "level": "national",
@@ -2501,7 +3164,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -2537,7 +3200,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -2771,19 +3434,6 @@
       },
       {
         "level": "site",
-        "location": "Menabe-Morondava",
-        "lat": -20.284722,
-        "lng": 44.3175,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2024",
-        "link": "https://www.helvetas.org/en/switzerland",
-        "contact": "john.brogan@helvetas.org"
-      },
-      {
-        "level": "site",
         "location": "Diana-Ambanja",
         "lat": -13.678611,
         "lng": 48.452222,
@@ -2831,6 +3481,19 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2024",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
+        "contact": "john.brogan@helvetas.org"
+      },
+      {
+        "level": "site",
+        "location": "Menabe-Morondava",
+        "lat": -20.284722,
+        "lng": 44.3175,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024",
         "link": "https://www.helvetas.org/en/switzerland",
         "contact": "john.brogan@helvetas.org"
       },
@@ -2844,7 +3507,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -2872,6 +3535,19 @@
     "entries": [
       {
         "level": "site",
+        "location": "Torreón",
+        "lat": 25.539444,
+        "lng": -103.448611,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "April 2018",
+        "link": "https://bmjopen.bmj.com/lookup/doi/10.1136/bmjopen-2020-040825",
+        "contact": "wise_scales@northwestern.edu"
+      },
+      {
+        "level": "site",
         "location": "Mérida",
         "lat": 20.97,
         "lng": -89.62,
@@ -2893,7 +3569,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "April 2018",
-        "link": "https://gh.bmj.com/content/4/5/e001750 AND https://bmjopen.bmj.com/lookup/doi/10.1136/bmjopen-2020-040825",
+        "link": "https://gh.bmj.com/content/4/5/e001750",
         "contact": "wise_scales@northwestern.edu"
       },
       {
@@ -3111,7 +3787,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "james@james-elliot.co.uk"
       },
       {
@@ -3284,7 +3960,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2024",
-        "link": "https://www.helvetas.org/en/switzerland",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
         "contact": "john.brogan@helvetas.org"
       },
       {
@@ -3297,7 +3973,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -3410,19 +4086,6 @@
       },
       {
         "level": "site",
-        "location": "Chirazulu",
-        "lat": -15.681,
-        "lng": 35.181,
-        "tool": "HWISE-4",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": null,
-        "contact": "robert.dreibelbis@lshtm.ac.uk"
-      },
-      {
-        "level": "site",
         "location": "unknown",
         "lat": -13.98,
         "lng": 33.79,
@@ -3436,6 +4099,19 @@
       },
       {
         "level": "site",
+        "location": "Chirazulu",
+        "lat": -15.681,
+        "lng": 35.181,
+        "tool": "HWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": null,
+        "contact": "robert.dreibelbis@lshtm.ac.uk"
+      },
+      {
+        "level": "site",
         "location": "various charity: water sites",
         "lat": -13.2543,
         "lng": 34.3015,
@@ -3444,8 +4120,21 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
+      },
+      {
+        "level": "site",
+        "location": "Bangwe, Blantyre",
+        "lat": -15.84,
+        "lng": 35.07,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "June 20–July 11, 2024",
+        "link": "https://doi.org/10.1021/acs.est.5c08820",
+        "contact": null
       },
       {
         "level": "national",
@@ -3495,15 +4184,15 @@
     "entries": [
       {
         "level": "site",
-        "location": "Zinder- Kantché",
-        "lat": 13.7,
-        "lng": 9.2,
+        "location": "Dosso-Dogondoutchi",
+        "lat": 13.65,
+        "lng": 4.033333,
         "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2024",
-        "link": "https://en.heks.ch/",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
         "contact": "john.brogan@helvetas.org"
       },
       {
@@ -3547,15 +4236,15 @@
       },
       {
         "level": "site",
-        "location": "Dosso-Dogondoutchi",
-        "lat": 13.65,
-        "lng": 4.033333,
+        "location": "Zinder- Kantché",
+        "lat": 13.7,
+        "lng": 9.2,
         "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2024",
-        "link": "https://www.helvetas.org/en/switzerland",
+        "link": "https://en.heks.ch/",
         "contact": "john.brogan@helvetas.org"
       },
       {
@@ -3568,7 +4257,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -3634,6 +4323,240 @@
         "contact": null
       },
       {
+        "level": "site",
+        "location": "Maguru, Kaura LGA",
+        "lat": 12.59,
+        "lng": 6.58,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Matseri, Anka LGA",
+        "lat": 12.11,
+        "lng": 5.93,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Kagara, Mafara LGA",
+        "lat": 12.57,
+        "lng": 6.06,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Moriki, Zurmi LGA",
+        "lat": 12.87,
+        "lng": 6.48,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Kanoma, Maru LGA",
+        "lat": 12.08,
+        "lng": 6.82,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Bagega, Anka LGA",
+        "lat": 11.87,
+        "lng": 5.98,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Kurya, Kaura LGA",
+        "lat": 12.59,
+        "lng": 6.58,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Mayanchi, Maru LGA",
+        "lat": 12.1,
+        "lng": 6.9,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Dauran, Zurmi LGA",
+        "lat": 12.84,
+        "lng": 6.92,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Wuya, Anka LGA",
+        "lat": 12.11,
+        "lng": 5.93,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Dogon Kade, Kaura LGA",
+        "lat": 12.59,
+        "lng": 6.58,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Magazu, Tsafe LGA",
+        "lat": 12.16,
+        "lng": 6.92,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Yandoto, Tsafe LGA",
+        "lat": 12.19,
+        "lng": 6.93,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Morai, Mafara LGA",
+        "lat": 12.57,
+        "lng": 6.06,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Jabaka, Maru LGA",
+        "lat": 12.33,
+        "lng": 6.4,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Jangebe, Mafara LGA",
+        "lat": 12.18,
+        "lng": 6.45,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Danjibga, Tsafe LGA",
+        "lat": 12.16,
+        "lng": 6.92,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Dutsi, Zurmi LGA",
+        "lat": 12.78,
+        "lng": 6.78,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "http://doi.org/10.35410/ijaeb.2024.5907",
+        "contact": null
+      },
+      {
         "level": "national",
         "location": null,
         "lat": null,
@@ -3658,19 +4581,6 @@
     "entries": [
       {
         "level": "site",
-        "location": "Kathmandu",
-        "lat": 27.7172,
-        "lng": 85.324,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "June 2017",
-        "link": "https://gh.bmj.com/content/4/5/e001750",
-        "contact": null
-      },
-      {
-        "level": "site",
         "location": "Karnali State (Dailekh, Jajarkot, Kalikot and Surkhet Districts)",
         "lat": 28.8375,
         "lng": 81.707778,
@@ -3684,6 +4594,19 @@
       },
       {
         "level": "site",
+        "location": "Kathmandu",
+        "lat": 27.7172,
+        "lng": 85.324,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "June 2017",
+        "link": "https://gh.bmj.com/content/4/5/e001750",
+        "contact": null
+      },
+      {
+        "level": "site",
         "location": "various charity: water sites",
         "lat": 23.3949,
         "lng": 84.124,
@@ -3692,7 +4615,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -3823,6 +4746,32 @@
         "contact": "S.Khalid@cgiar.org"
       },
       {
+        "level": "site",
+        "location": "Rawalpindi",
+        "lat": 33.5651,
+        "lng": 73.0169,
+        "tool": "IWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.3389/frwa.2024.1423237",
+        "contact": "s.khalid@cgiar.org"
+      },
+      {
+        "level": "site",
+        "location": "Islamabad",
+        "lat": 33.6844,
+        "lng": 73.0479,
+        "tool": "IWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.3389/frwa.2024.1423237",
+        "contact": "s.khalid@cgiar.org"
+      },
+      {
         "level": "national",
         "location": null,
         "lat": null,
@@ -3883,6 +4832,19 @@
         "dates": "2024",
         "link": null,
         "contact": "Israel.Rios@fao.org"
+      },
+      {
+        "level": "site",
+        "location": "Panama — nationwide online recruitment",
+        "lat": 8.538,
+        "lng": -80.7821,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "January–June 2024",
+        "link": "https://doi.org/10.3390/dietetics4040042",
+        "contact": " israel.rios@fao.org"
       },
       {
         "level": "national",
@@ -3958,19 +4920,6 @@
       },
       {
         "level": "site",
-        "location": "Multiple sites",
-        "lat": 12.8797,
-        "lng": 121.774,
-        "tool": "HWISE-4",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://www.unilever.com/news/hygiene-behaviour-change-coalition/",
-        "contact": "jaynie.vonk@oxfamnovib.nl"
-      },
-      {
-        "level": "site",
         "location": "Island Groups: Luzon, Visayas, and Mindanao",
         "lat": 10.3527,
         "lng": 123.9136,
@@ -3994,6 +4943,32 @@
         "dates": "2023-2030",
         "link": "https://opsusc.org/lcsfc-overview-whole.php",
         "contact": "josh.miller@unc.edu"
+      },
+      {
+        "level": "site",
+        "location": "Multiple sites",
+        "lat": 12.8797,
+        "lng": 121.774,
+        "tool": "HWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://www.unilever.com/news/hygiene-behaviour-change-coalition/",
+        "contact": "jaynie.vonk@oxfamnovib.nl"
+      },
+      {
+        "level": "site",
+        "location": "Legazpi City, Albay (barangays served by local water district)",
+        "lat": null,
+        "lng": null,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1080/1573062X.2025.2472326",
+        "contact": null
       },
       {
         "level": "national",
@@ -4053,6 +5028,32 @@
         "dates": "October-December 2023",
         "link": "https://revistas.uni.edu.py/index.php/agros/issue/view/47/21",
         "contact": "sarahtorhan@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "General Artigas District",
+        "lat": -26.93,
+        "lng": -56.22,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://revistas.uni.edu.py/index.php/agros/issue/download/47/21",
+        "contact": "sarahtorhan@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "Alto Verá District",
+        "lat": -26.75,
+        "lng": -55.77,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://revistas.uni.edu.py/index.php/agros/issue/download/47/21",
+        "contact": "sarahtorhan@gmail.com"
       }
     ]
   },
@@ -4067,6 +5068,19 @@
       {
         "level": "site",
         "location": "Gaza",
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "tool": "HWISE-12",
+        "status": "Planned",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://en.heks.ch",
+        "contact": "john.brogan@helvetas.org"
+      },
+      {
+        "level": "site",
+        "location": "Gaza",
         "lat": 31.37177,
         "lng": 34.45,
         "tool": "HWISE-4",
@@ -4076,19 +5090,6 @@
         "dates": "July 7-12, 2025",
         "link": "https://drive.google.com/file/d/1DyMYkxMlm_xxaaF49XXE_P5CZGxXVMXI/view?pli=1",
         "contact": "ekruger@unicef.org"
-      },
-      {
-        "level": "site",
-        "location": "Gaza",
-        "lat": 31.5,
-        "lng": 34.5,
-        "tool": "HWISE-4",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://drive.google.com/file/d/1Xj4TksIGyAdRluOLdp5UyKG-xs4O_eCa/view",
-        "contact": null
       },
       {
         "level": "site",
@@ -4115,19 +5116,6 @@
         "dates": "July, June, April, March, February of 2025",
         "link": "https://response.reliefweb.int/palestine/water-sanitation-and-hygiene",
         "contact": null
-      },
-      {
-        "level": "site",
-        "location": "Gaza",
-        "lat": 31.5017,
-        "lng": 34.4668,
-        "tool": "HWISE-12",
-        "status": "Planned",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://en.heks.ch",
-        "contact": "john.brogan@helvetas.org"
       },
       {
         "level": "site",
@@ -4221,6 +5209,71 @@
         "contact": "j.w.vintges@uva.nl"
       },
       {
+        "level": "site",
+        "location": "Rafah",
+        "lat": 31.29,
+        "lng": 34.25,
+        "tool": "HWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024-09",
+        "link": "https://doi.org/10.1186/s12939-025-02699-6",
+        "contact": "feten.fekih@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "Khan Younis",
+        "lat": 31.34,
+        "lng": 34.3,
+        "tool": "HWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024-09",
+        "link": "https://doi.org/10.1186/s12939-025-02699-6",
+        "contact": "feten.fekih@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "Deir al-Balah",
+        "lat": 31.42,
+        "lng": 34.35,
+        "tool": "HWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024-09",
+        "link": "https://doi.org/10.1186/s12939-025-02699-6",
+        "contact": "feten.fekih@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "Gaza City",
+        "lat": 31.5,
+        "lng": 34.47,
+        "tool": "HWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024-09",
+        "link": "https://doi.org/10.1186/s12939-025-02699-6",
+        "contact": "feten.fekih@gmail.com"
+      },
+      {
+        "level": "site",
+        "location": "North Gaza",
+        "lat": 31.55,
+        "lng": 34.49,
+        "tool": "HWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2024-09",
+        "link": "https://doi.org/10.1186/s12939-025-02699-6",
+        "contact": "feten.fekih@gmail.com"
+      },
+      {
         "level": "national",
         "location": null,
         "lat": null,
@@ -4289,7 +5342,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -4374,7 +5427,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -4446,7 +5499,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
       },
       {
@@ -4606,7 +5659,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "2024",
-        "link": "https://www.helvetas.org/en/switzerland",
+        "link": "https://www.helvetas.org/en/switzerland/how-you-can-help/follow-us/blog/water-and-sanitation/The%20WISE%20Scales%20Measure%20Water%20Users%20Experiences",
         "contact": "john.brogan@helvetas.org"
       }
     ]
@@ -4723,6 +5776,19 @@
         "dates": "2021-2022",
         "link": "https://doi.org/10.1017/gmh.2024.27",
         "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Bangkok, Thailand",
+        "lat": 13.7563,
+        "lng": 100.5018,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "August 2021–February 2022",
+        "link": "https://doi.org/10.1017/gmh.2024.27",
+        "contact": "carmen.logie@utoronto.ca"
       }
     ]
   },
@@ -4734,6 +5800,32 @@
     "status": "completed",
     "nationallyRepresentative": false,
     "entries": [
+      {
+        "level": "site",
+        "location": "Khatlon",
+        "lat": 37.9114,
+        "lng": 69.097,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.7910/DVN/YPTNYW",
+        "contact": "mohru.mardonova@gmail.com, mailto:i.lambrecht@uliege.be"
+      },
+      {
+        "level": "site",
+        "location": "Sughd",
+        "lat": 39.5155,
+        "lng": 69.097,
+        "tool": "IWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.7910/DVN/YPTNYW",
+        "contact": "mohru.mardonova@gmail.com , mailto:i.lambrecht@uliege.be"
+      },
       {
         "level": "site",
         "location": "Dushanbe",
@@ -4749,32 +5841,6 @@
       },
       {
         "level": "site",
-        "location": "Khatlon",
-        "lat": 37.9114,
-        "lng": 69.097,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://urldefense.com/v3/__https://doi.org/10.7910/DVN/YPTNYW__;!!Dq0X2DkFhyF93HkjWTBQKhk!VE0G3v85-0HBh9OGQlXa1LuDP-ww1onS2qvzpmflK_yNQwksyzUpVEj9qqG-GkUT8Gd0KSZ-kA0KFHCpG56akV62AjXLNg$",
-        "contact": "mohru.mardonova@gmail.com"
-      },
-      {
-        "level": "site",
-        "location": "Sughd",
-        "lat": 39.5155,
-        "lng": 69.097,
-        "tool": "IWISE-4",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://urldefense.com/v3/__https://doi.org/10.7910/DVN/YPTNYW__;!!Dq0X2DkFhyF93HkjWTBQKhk!VE0G3v85-0HBh9OGQlXa1LuDP-ww1onS2qvzpmflK_yNQwksyzUpVEj9qqG-GkUT8Gd0KSZ-kA0KFHCpG56akV62AjXLNg$",
-        "contact": "mohru.mardonova@gmail.com"
-      },
-      {
-        "level": "site",
         "location": "Khatlon Province",
         "lat": 37.9114,
         "lng": 69.097,
@@ -4783,7 +5849,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Start Date: 2025-01; End Date: 2025-03",
-        "link": "https://urldefense.com/v3/__https:/doi.org/10.7910/DVN/YPTNYW__;!!Dq0X2DkFhyF93HkjWTBQKhk!VE0G3v85-0HBh9OGQlXa1LuDP-ww1onS2qvzpmflK_yNQwksyzUpVEj9qqG-GkUT8Gd0KSZ-kA0KFHCpG56akV62AjXLNg$",
+        "link": "https://doi.org/10.7910/DVN/YPTNYW",
         "contact": "i.lambrecht@uliege.be"
       },
       {
@@ -4796,7 +5862,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Start Date: 2025-01; End Date: 2025-03",
-        "link": "https://urldefense.com/v3/__https:/doi.org/10.7910/DVN/YPTNYW__;!!Dq0X2DkFhyF93HkjWTBQKhk!VE0G3v85-0HBh9OGQlXa1LuDP-ww1onS2qvzpmflK_yNQwksyzUpVEj9qqG-GkUT8Gd0KSZ-kA0KFHCpG56akV62AjXLNg$",
+        "link": "https://doi.org/10.7910/DVN/YPTNYW",
         "contact": "i.lambrecht@uliege.be"
       },
       {
@@ -4809,7 +5875,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Start Date: 2025-01; End Date: 2025-03",
-        "link": "https://urldefense.com/v3/__https:/doi.org/10.7910/DVN/YPTNYW__;!!Dq0X2DkFhyF93HkjWTBQKhk!VE0G3v85-0HBh9OGQlXa1LuDP-ww1onS2qvzpmflK_yNQwksyzUpVEj9qqG-GkUT8Gd0KSZ-kA0KFHCpG56akV62AjXLNg$",
+        "link": "https://doi.org/10.7910/DVN/YPTNYW",
         "contact": "i.lambrecht@uliege.be"
       },
       {
@@ -4822,7 +5888,7 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "10-2024",
-        "link": "https://urldefense.com/v3/__https://hdl.handle.net/10568/182632__;!!Dq0X2DkFhyF93HkjWTBQKhk!VxM_azeo1Q-NSHHQn1DojHM5eEtw-RDo5f19TYJKzWzLPOiZZZDLtm59jtmcHynVHyhKaGoIrUD9BT6xueql3fXSnaGZw8ik$",
+        "link": null,
         "contact": "i.lambrecht@uliege.be"
       }
     ]
@@ -4942,6 +6008,32 @@
     "entries": [
       {
         "level": "site",
+        "location": "Northwest villages",
+        "lat": -6.369,
+        "lng": 34.8888,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036159/",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Mwanza",
+        "lat": -2.5164,
+        "lng": 32.9175,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036159/",
+        "contact": null
+      },
+      {
+        "level": "site",
         "location": "Mbeya",
         "lat": -8.9094,
         "lng": 33.4608,
@@ -4964,32 +6056,6 @@
         "source": null,
         "dates": null,
         "link": "https://link.springer.com/content/pdf/10.1186/s12889-024-18074-z.pdf",
-        "contact": null
-      },
-      {
-        "level": "site",
-        "location": "Mbeya",
-        "lat": -8.9094,
-        "lng": 33.4608,
-        "tool": "HWISE-4",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://doi.org/10.1080/17441692.2024.2409369",
-        "contact": null
-      },
-      {
-        "level": "site",
-        "location": "Iringa",
-        "lat": -7.7681,
-        "lng": 35.6861,
-        "tool": "HWISE-4",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": null,
-        "link": "https://doi.org/10.1080/17441692.2024.2409369",
         "contact": null
       },
       {
@@ -5020,28 +6086,28 @@
       },
       {
         "level": "site",
-        "location": "Northwest villages",
-        "lat": -6.369,
-        "lng": 34.8888,
-        "tool": "HWISE-12",
+        "location": "Mbeya",
+        "lat": -8.9094,
+        "lng": 33.4608,
+        "tool": "HWISE-4",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
         "dates": null,
-        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036159/",
+        "link": "https://doi.org/10.1080/17441692.2024.2409369",
         "contact": null
       },
       {
         "level": "site",
-        "location": "Mwanza",
-        "lat": -2.5164,
-        "lng": 32.9175,
-        "tool": "HWISE-12",
+        "location": "Iringa",
+        "lat": -7.7681,
+        "lng": 35.6861,
+        "tool": "HWISE-4",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
         "dates": null,
-        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036159/",
+        "link": "https://doi.org/10.1080/17441692.2024.2409369",
         "contact": null
       },
       {
@@ -5054,8 +6120,47 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
+      },
+      {
+        "level": "site",
+        "location": "Moshi, Kilimanjaro Region",
+        "lat": -3.35,
+        "lng": 37.34,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "March–November 2024",
+        "link": "https://doi.org/10.1177/09564624261446403",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Rural northwestern Tanzania, S. mansoni-endemic villages (specific villages unnamed)",
+        "lat": -2.52,
+        "lng": 32.9,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1093/ofid/ofae161",
+        "contact": "amm9160@med.cornell.edu"
+      },
+      {
+        "level": "site",
+        "location": "Rural northwestern Tanzania, S. haematobium-endemic villages (specific villages unnamed)",
+        "lat": -2.65,
+        "lng": 32.95,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1093/ofid/ofae161",
+        "contact": "amm9160@med.cornell.edu"
       },
       {
         "level": "national",
@@ -5168,8 +6273,112 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
+      },
+      {
+        "level": "site",
+        "location": "Rubaga (Lubaga), Kampala",
+        "lat": 0.302,
+        "lng": 32.552,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "February–March 2022",
+        "link": "https://doi.org/10.1016/j.ssmmh.2024.100306",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Katwe, Kampala",
+        "lat": 0.298,
+        "lng": 32.572,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "February–March 2022",
+        "link": "https://doi.org/10.1016/j.ssmmh.2024.100306",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Nsambya, Kampala",
+        "lat": 0.298,
+        "lng": 32.59,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "February–March 2022",
+        "link": "https://doi.org/10.1016/j.ssmmh.2024.100306",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Kabalagala, Kampala",
+        "lat": 0.292,
+        "lng": 32.602,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "February–March 2022",
+        "link": "https://doi.org/10.1016/j.ssmmh.2024.100306",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Kansanga, Kampala",
+        "lat": 0.281,
+        "lng": 32.615,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "February–March 2022",
+        "link": "https://doi.org/10.1016/j.ssmmh.2024.100306",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Bidi Bidi Refugee Settlement, Zone 3, Yumbe District",
+        "lat": 3.47,
+        "lng": 31.3,
+        "tool": "HWISE-11",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "March 2021",
+        "link": "https://doi.org/10.1093/inthealth/ihac065",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Kampala; MARPI clinic recruitment",
+        "lat": 0.3476,
+        "lng": 32.5825,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "June 2024–February 2025",
+        "link": "https://doi.org/10.1111/hiv.70275",
+        "contact": "carmen.logie@utoronto.ca"
+      },
+      {
+        "level": "site",
+        "location": "Specific sites not reported; Uganda country-level point",
+        "lat": 1.3733,
+        "lng": 32.2903,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "September 2021–January 2022",
+        "link": "https://doi.org/10.1093/heapro/daag111",
+        "contact": "sk8dhill@uwaterloo.ca"
       },
       {
         "level": "site",
@@ -5346,19 +6555,6 @@
       },
       {
         "level": "site",
-        "location": "East Palestine, OH  and surrounding areas",
-        "lat": 40.8339,
-        "lng": -80.5395,
-        "tool": "HWISE-12",
-        "status": "Completed",
-        "nationallyRepresentative": false,
-        "source": null,
-        "dates": "2023",
-        "link": "https://iopscience.iop.org/article/10.1088/2634-4505/adffe3",
-        "contact": null
-      },
-      {
-        "level": "site",
         "location": "Puerto Rico",
         "lat": 18.2208,
         "lng": -66.5901,
@@ -5369,6 +6565,19 @@
         "dates": "May 2022-Feb 2023",
         "link": "https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2024.1357921/full",
         "contact": "tntelson@iastate.edu"
+      },
+      {
+        "level": "site",
+        "location": "East Palestine, OH  and surrounding areas",
+        "lat": 40.8339,
+        "lng": -80.5395,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2023",
+        "link": "https://iopscience.iop.org/article/10.1088/2634-4505/adffe3",
+        "contact": null
       },
       {
         "level": "site",
@@ -5433,7 +6642,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5446,7 +6655,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5459,7 +6668,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5472,7 +6681,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5485,7 +6694,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5498,7 +6707,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5511,7 +6720,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5524,7 +6733,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5537,7 +6746,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5550,7 +6759,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5563,7 +6772,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5576,7 +6785,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5589,7 +6798,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5602,7 +6811,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5615,7 +6824,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5628,7 +6837,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5641,7 +6850,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.3390/ijerph23070891",
-        "contact": null
+        "contact": "nila.pradhananga@okstate.edu"
       },
       {
         "level": "site",
@@ -5667,7 +6876,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.1016/j.scitotenv.2021.150448",
-        "contact": null
+        "contact": "rmulhern@rti.org"
       },
       {
         "level": "site",
@@ -5680,7 +6889,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.1016/j.scitotenv.2021.150448",
-        "contact": null
+        "contact": "rmulhern@rti.org"
       },
       {
         "level": "site",
@@ -5693,7 +6902,7 @@
         "source": null,
         "dates": null,
         "link": "https://doi.org/10.1016/j.scitotenv.2021.150448",
-        "contact": null
+        "contact": "rmulhern@rti.org"
       },
       {
         "level": "site",
@@ -5815,6 +7024,19 @@
     "entries": [
       {
         "level": "site",
+        "location": "KwaZulu-Natal Province",
+        "lat": -28.5306,
+        "lng": 30.8958,
+        "tool": "IWISE-12",
+        "status": "Planned",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "2025",
+        "link": "https://app.dimensions.ai/details/publication/pub.1153377941",
+        "contact": null
+      },
+      {
+        "level": "site",
         "location": "Magareng Local Municipality",
         "lat": -28.166667,
         "lng": 24.833333,
@@ -5828,15 +7050,93 @@
       },
       {
         "level": "site",
-        "location": "KwaZulu-Natal Province",
-        "lat": -28.5306,
-        "lng": 30.8958,
-        "tool": "IWISE-12",
-        "status": "Planned",
+        "location": "Magareng, Northern Cape (Warrenton reference point)",
+        "lat": -28.113,
+        "lng": 24.8475,
+        "tool": "HWISE-12",
+        "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "2025",
-        "link": "https://app.dimensions.ai/details/publication/pub.1153377941",
+        "dates": "June 6–August 4, 2022",
+        "link": "https://doi.org/10.1016/j.dib.2024.110805",
+        "contact": "s.ngarava@uu.nl"
+      },
+      {
+        "level": "site",
+        "location": "Matatiele, Eastern Cape",
+        "lat": -30.3436,
+        "lng": 28.8116,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "June 6–August 4, 2022",
+        "link": "https://doi.org/10.1016/j.dib.2024.110805",
+        "contact": "s.ngarava@uu.nl"
+      },
+      {
+        "level": "site",
+        "location": "Greater Taung, North West (Taung reference point)",
+        "lat": -27.5311,
+        "lng": 24.7866,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "June 6–August 4, 2022",
+        "link": "https://doi.org/10.1016/j.dib.2024.110805",
+        "contact": "s.ngarava@uu.nl"
+      },
+      {
+        "level": "site",
+        "location": "Magareng Local Municipality, Majeng / Ward 5, Northern Cape",
+        "lat": -28.11,
+        "lng": 24.85,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1016/j.landusepol.2023.106878",
+        "contact": "s.ngarava@uu.nl"
+      },
+      {
+        "level": "site",
+        "location": "Matatiele Local Municipality, Eastern Cape",
+        "lat": -30.3436,
+        "lng": 28.8116,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1016/j.landusepol.2023.106878",
+        "contact": "s.ngarava@uu.nl"
+      },
+      {
+        "level": "site",
+        "location": "Greater Taung Local Municipality, North West",
+        "lat": -27.53,
+        "lng": 24.78,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": null,
+        "link": "https://doi.org/10.1016/j.landusepol.2023.106878",
+        "contact": "s.ngarava@uu.nl"
+      },
+      {
+        "level": "site",
+        "location": "Msunduzi Municipality, KwaZulu-Natal (government psychiatric hospitals and participants' households; specific facilities unnamed)",
+        "lat": -29.61,
+        "lng": 30.39,
+        "tool": "HWISE-12",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "July–December 2023",
+        "link": "https://doi.org/10.4102/sajpsychiatry.v32i0.2455",
         "contact": null
       },
       {
@@ -5864,16 +7164,29 @@
     "entries": [
       {
         "level": "site",
-        "location": "Lusaka",
-        "lat": -15.416667,
-        "lng": 28.283333,
-        "tool": "HWISE-12",
+        "location": "Western Province",
+        "lat": -15.5,
+        "lng": 23.5,
+        "tool": "IWISE-4",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "July 2013-June 2017",
-        "link": "https://oxfamilibrary.openrepository.com/handle/10546/621152",
-        "contact": "jaynie.vonk@oxfamnovib.nl"
+        "dates": "November 2023",
+        "link": null,
+        "contact": "kara.stuart@aquaya.org"
+      },
+      {
+        "level": "site",
+        "location": "Northern Province",
+        "lat": -10.0,
+        "lng": 31.0,
+        "tool": "IWISE-4",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "November 2023",
+        "link": null,
+        "contact": "kara.stuart@aquaya.org"
       },
       {
         "level": "site",
@@ -5903,29 +7216,29 @@
       },
       {
         "level": "site",
-        "location": "Western Province",
-        "lat": -15.5,
-        "lng": 23.5,
-        "tool": "IWISE-4",
-        "status": "Completed",
+        "location": "Choma District, Southern Province",
+        "lat": -16.666667,
+        "lng": 27.166667,
+        "tool": "HWISE-12",
+        "status": "Planned",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "November 2023",
-        "link": null,
-        "contact": "kara.stuart@aquaya.org"
+        "dates": "2024",
+        "link": "https://hope.edu/research/global-water-research-institute/",
+        "contact": "best@hope.edu"
       },
       {
         "level": "site",
-        "location": "Northern Province",
-        "lat": -10.0,
-        "lng": 31.0,
-        "tool": "IWISE-4",
+        "location": "Lusaka",
+        "lat": -15.416667,
+        "lng": 28.283333,
+        "tool": "HWISE-12",
         "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "November 2023",
-        "link": null,
-        "contact": "kara.stuart@aquaya.org"
+        "dates": "July 2013-June 2017",
+        "link": "https://oxfamilibrary.openrepository.com/handle/10546/621152",
+        "contact": "jaynie.vonk@oxfamnovib.nl"
       },
       {
         "level": "site",
@@ -5942,16 +7255,16 @@
       },
       {
         "level": "site",
-        "location": "Choma District, Southern Province",
-        "lat": -16.666667,
-        "lng": 27.166667,
+        "location": "Macha Hospital, Choma District",
+        "lat": -16.39,
+        "lng": 26.79,
         "tool": "HWISE-12",
-        "status": "Planned",
+        "status": "Completed",
         "nationallyRepresentative": false,
         "source": null,
-        "dates": "2024",
-        "link": "https://hope.edu/research/global-water-research-institute/",
-        "contact": "best@hope.edu"
+        "dates": "March 2021–February 2022",
+        "link": "https://doi.org/10.1371/journal.pone.0300033",
+        "contact": "acpalmer@jhu.edu"
       },
       {
         "level": "national",
@@ -5986,8 +7299,34 @@
         "nationallyRepresentative": false,
         "source": null,
         "dates": "Expected Mid/Late 2025",
-        "link": "https://www.charitywater.org/",
+        "link": "https://www.charitywater.org/stories/measuring-clean-water-impact-in-data-scarce-environments",
         "contact": "scott.miller@charitywater.org"
+      },
+      {
+        "level": "site",
+        "location": "Makusha, Shurugwi District, Midlands Province",
+        "lat": -19.6774,
+        "lng": 29.9967,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "09/03/2020–12/04/2020",
+        "link": "https://doi.org/10.1371/journal.pone.0285570",
+        "contact": null
+      },
+      {
+        "level": "site",
+        "location": "Zvamabande (Zvambande), Shurugwi District, Midlands Province",
+        "lat": -19.75,
+        "lng": 30.1667,
+        "tool": "HWISE-OTHER",
+        "status": "Completed",
+        "nationallyRepresentative": false,
+        "source": null,
+        "dates": "09/03/2020–12/04/2020",
+        "link": "https://doi.org/10.1371/journal.pone.0285570",
+        "contact": null
       },
       {
         "level": "national",
